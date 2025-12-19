@@ -40,7 +40,7 @@ export default function ProductCard({ product }: ProductCardProps) {
           </span>
           <button
             onClick={() => addToCart(product)}
-            className="bg-black text-white px-6 py-2.5 rounded-lg hover:bg-gray-800 transition-all duration-200 font-semibold uppercase text-sm tracking-wide border-2 border-black hover:border-gray-800"
+            className="bg-black text-white px-4 py-2 rounded-lg hover:bg-gray-800 transition-all duration-200 font-semibold uppercase text-xs tracking-wide border-2 border-black hover:border-gray-800"
           >
             Add to Cart
           </button>
